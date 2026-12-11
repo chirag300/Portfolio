@@ -1,41 +1,41 @@
-import { useEffect, useState } from "react";
-import { Nav, Palette } from "./components/Chrome.jsx";
-import Story from "./components/Story.jsx";
-import { Contact, Finding, Footer, Hero, People, Research, Roles, Teaching } from "./components/Sections.jsx";
-import { useReveal } from "./lib/hooks.js";
+import { useEffect } from "react";
+import Nav from "./components/Nav.jsx";
+import Hero from "./components/Hero.jsx";
+import Intro from "./components/Intro.jsx";
+import Skills from "./components/Skills.jsx";
+import Journey from "./components/Journey.jsx";
+import Toolkit from "./components/Toolkit.jsx";
+import Work from "./components/Work.jsx";
+import Stage from "./components/Stage.jsx";
+import People from "./components/People.jsx";
+import Contact from "./components/Contact.jsx";
+import Footer from "./components/Footer.jsx";
 
 export default function App() {
-  const [palette, setPalette] = useState(false);
-  useReveal();
   useEffect(() => {
-    const onKey = (e) => {
-      const typing = /input|textarea/i.test(e.target.tagName);
-      if ((e.key === "k" && (e.metaKey || e.ctrlKey)) || (e.key === "/" && !typing)) {
-        e.preventDefault();
-        setPalette(true);
-      }
-    };
-    addEventListener("keydown", onKey);
-    return () => removeEventListener("keydown", onKey);
+    let stop;
+    import("./motion/index.js").then((m) => (stop = m.start()));
+    return () => stop?.();
   }, []);
 
   return (
     <>
-      <a className="skip" href="#main">Skip to content</a>
-      <Nav onPalette={() => setPalette(true)} />
-      <main id="main">
-        <span id="top" />
+      <Nav />
+      <main>
         <Hero />
-        <Story />
-        <Finding />
-        <Research />
-        <Roles />
-        <Teaching />
+        <Intro />
+        <Skills />
+        <Journey />
+        <Toolkit />
+        <Work />
+        <Stage />
         <People />
         <Contact />
       </main>
       <Footer />
-      <Palette open={palette} onClose={() => setPalette(false)} />
+      <div className="cursor" aria-hidden="true">
+        <span className="cursor__label" />
+      </div>
     </>
   );
 }

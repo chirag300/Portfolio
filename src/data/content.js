@@ -3,7 +3,9 @@
 
 export const person = {
   name: "Chirag Seth",
-  line: "Optimization and learning that adapt when plans meet reality.",
+  first: "Chirag",
+  tagline: ["I optimize supply chains", "and teach them to adapt."],
+  now: ["PhD researcher, AI and", "Operations Research, Waterloo"],
   role: "PhD researcher in AI and Operations Research, University of Waterloo",
   email: "chirag30seth@gmail.com",
   links: [
@@ -12,36 +14,6 @@ export const person = {
     { label: "arXiv", href: "https://arxiv.org/search/?searchtype=author&query=Seth%2C+Chirag" },
     { label: "Instagram", href: "https://www.instagram.com/chiragseth_/" },
   ],
-};
-
-export const places = {
-  delhi: { name: "New Delhi", lon: 77.21, lat: 28.61 },
-  india: { name: "India", lon: 77.21, lat: 28.61 },
-  waterloo: { name: "Waterloo, Ontario", lon: -80.52, lat: 43.46 },
-  montreal: { name: "Montréal", lon: -73.58, lat: 45.5 },
-  edmonton: { name: "Edmonton", lon: -113.49, lat: 53.55 },
-  seoul: { name: "Seoul", lon: 126.98, lat: 37.57 },
-};
-
-export const chapters = [
-  { year: "2019", place: "delhi", title: "Information Technology", text: "B.Tech at Guru Gobind Singh Indraprastha University, New Delhi." },
-  { year: "2022", place: "india", title: "Data, in the field", text: "Analyst intern at BYJU’S, then data intern at Urban Company: pipelines, dashboards, logistics." },
-  { year: "2022", place: "india", title: "A patent, filed", text: "A wireless system that detects offensive activity and alerts by missed call. Indian application 202211029921." },
-  { year: "2023", place: "india", title: "Samsung", text: "Software and ML intern. Defect detection that cut resolution time by 30%." },
-  { year: "2023", place: "waterloo", title: "Master of Applied Science", text: "Management Sciences at Waterloo, with Mehrdad Pirnia and James Bookbinder." },
-  { year: "2024", place: "montreal", title: "Smart Freight Centre", text: "Presented IoT logistics for fresh produce at McGill, beside delegates from UPS and Siemens." },
-  { year: "2024", place: "waterloo", title: "Teaching begins", text: "Teaching assistant in machine learning, numerical methods and decision support." },
-  { year: "2025", place: "edmonton", title: "CORS, 66th conference", text: "An adaptive optimization model: 37% faster delivery than worst-case and stochastic planning." },
-  { year: "2025", place: "seoul", title: "TSL Conference", text: "Reinforcement learning for fresh produce, accepted to the INFORMS Transportation Science proceedings." },
-  { year: "2025", place: "waterloo", title: "Thesis, then Alert Labs", text: "Thesis defended. Then fault detection for HVAC compressors across 1,500+ connected units." },
-  { year: "2026", place: "waterloo", title: "PhD begins", text: "AI and Operations Research: optimization, probabilistic models, algorithmic efficiency." },
-];
-
-export const finding = {
-  value: "18",
-  unit: "%",
-  text: "longer average shelf life for fresh produce under my adaptive model, with 80% less freshness deviation.",
-  source: "MASc thesis, University of Waterloo, 2025",
 };
 
 export const papers = [
@@ -132,6 +104,7 @@ export const roles = [
     company: "Alert Labs",
     role: "Research Scientist",
     years: "2025",
+    color: "#1f8a5b",
     lines: [
       "Fault detection for HVAC compressors and capacitors from IoT telemetry, 1,500+ units.",
       "Isolation Forest, Random Forest and LSTM autoencoders, explained with SHAP.",
@@ -141,6 +114,7 @@ export const roles = [
   },
   {
     company: "Dawn Energy",
+    color: "#ff6a3d",
     role: "Details to follow",
     years: "2026",
     lines: ["Chirag to confirm title, dates and scope."],
@@ -149,6 +123,8 @@ export const roles = [
   },
   {
     company: "Samsung",
+    color: "#1428a0",
+    icon: "Samsung",
     role: "Software and ML Intern",
     years: "2023",
     lines: [
@@ -159,6 +135,7 @@ export const roles = [
   },
   {
     company: "Urban Company",
+    color: "#4a443e",
     role: "Data Intern",
     years: "2022 to 2023",
     lines: [
@@ -169,6 +146,8 @@ export const roles = [
   },
   {
     company: "BYJU’S",
+    color: "#813588",
+    icon: "Byju's",
     role: "Analyst Intern",
     years: "2022",
     lines: [
@@ -196,11 +175,90 @@ export const people = [
   { name: "Fuat Can Beylunioğlu", relation: "Course professor", detail: "TA for MSE 446/623, Machine Learning.", group: "Teaching" },
 ];
 
-export const venues = [
-  { name: "University of Waterloo", detail: "MASc 2023 to 2025, PhD from 2026" },
-  { name: "Smart Freight Centre", detail: "Symposium 2024, McGill University" },
-  { name: "CORS", detail: "66th annual conference, Edmonton, 2025" },
-  { name: "INFORMS TSL", detail: "TSL Conference, Seoul, 2025" },
-  { name: "Alert Labs", detail: "Research scientist, 2025" },
-  { name: "Samsung", detail: "Software and ML intern, 2023" },
+export const intro =
+  "I'm a PhD researcher in AI and Operations Research at the University of Waterloo. I build optimization and reinforcement learning models that keep fresh food fresher on its way to you, a path that runs from data internships in India and Samsung to conference stages in Montréal, Edmonton and Seoul.";
+
+// Four tilted cards. `art` picks the shape cut into the ring artwork.
+export const skills = [
+  {
+    title: ["Optimization &", "Operations Research"],
+    art: "circle",
+    from: "#0a3cff",
+    to: "#0a9fe6",
+    back: "Multi-stage adaptive models that re-plan delivery routes as sensor data arrives.",
+    tags: ["Gurobi", "Stochastic programming", "Routing"],
+  },
+  {
+    title: ["Reinforcement", "Learning"],
+    art: "square",
+    from: "#00a152",
+    to: "#0a9cb8",
+    back: "Deep Q-learning agents that learn when to reroute fresh produce before it spoils.",
+    tags: ["Deep Q-learning", "TensorFlow", "Simulation"],
+  },
+  {
+    title: ["Machine Learning", "& AI"],
+    art: "triangle",
+    from: "#ff2e93",
+    to: "#ff6a3d",
+    back: "Fault detection on IoT telemetry, transformers for text-to-SQL, vision on event cameras.",
+    tags: ["PyTorch", "LSTM autoencoders", "Transformers"],
+  },
+  {
+    title: ["Data Engineering", "& Analytics"],
+    art: "diamond",
+    from: "#ffd400",
+    to: "#ff5f00",
+    back: "Pipelines across Spark, Databricks and Azure for warehouse, finance and product data.",
+    tags: ["Apache Spark", "Databricks", "Airflow"],
+  },
 ];
+
+// Life stages for the floating photo frames. `photo` is filled in once Chirag's uploads arrive.
+export const journey = [
+  { id: "delhi", year: "2019", place: "New Delhi", title: "B.Tech, Information Technology", tone: ["#ffb36b", "#ff7b00"] },
+  { id: "byjus", year: "2022", place: "India", title: "Analyst intern, BYJU’S", tone: ["#c58bd6", "#813588"] },
+  { id: "urban", year: "2022", place: "India", title: "Data intern, Urban Company", tone: ["#a6a6a6", "#4a443e"] },
+  { id: "samsung", year: "2023", place: "India", title: "Software and ML intern, Samsung", tone: ["#6f8cff", "#1428a0"] },
+  { id: "waterloo", year: "2023", place: "Waterloo", title: "MASc, Management Sciences", tone: ["#ffe27a", "#e0a800"] },
+  { id: "mcgill", year: "2024", place: "Montréal", title: "Smart Freight Centre, McGill", tone: ["#ff8f8f", "#d6202a"] },
+  { id: "edmonton", year: "2025", place: "Edmonton", title: "66th CORS Conference", tone: ["#7fd6ff", "#0a7bd6"] },
+  { id: "seoul", year: "2025", place: "Seoul", title: "TSL Conference", tone: ["#9be7c4", "#16a06b"] },
+  { id: "alert", year: "2025", place: "Waterloo", title: "Research scientist, Alert Labs", tone: ["#8fe0b4", "#1f8a5b"] },
+  { id: "phd", year: "2026", place: "Waterloo", title: "PhD begins", tone: ["#ffd0a1", "#a4988b"] },
+];
+
+// Polaroid pile. `icon` names a simple-icons export; tools without one show a wordmark.
+export const tools = [
+  "Python", "PyTorch", "TensorFlow", "scikit-learn", "pandas", "NumPy", "Gurobi", "Jupyter",
+  "Apache Spark", "Databricks", "Apache Airflow", "Docker", "PostgreSQL", "MongoDB", "Git",
+  "OpenCV", "R", "Jenkins", "pytest", "Tableau",
+];
+
+export const talks = [
+  { id: "mcgill", year: "2024", place: "McGill University, Montréal", title: "Smart Freight Centre Symposium", tone: ["#ff8f8f", "#d6202a"] },
+  { id: "edmonton", year: "2025", place: "Edmonton", title: "66th CORS Conference", tone: ["#7fd6ff", "#0a7bd6"] },
+  { id: "seoul", year: "2025", place: "Seoul", title: "INFORMS TSL Conference", tone: ["#9be7c4", "#16a06b"] },
+  { id: "defence", year: "2025", place: "University of Waterloo", title: "MASc thesis defence", tone: ["#ffe27a", "#e0a800"] },
+];
+
+// Poster artwork for the research cards.
+export const posters = {
+  tsl: { big: ["Deep Q", "Routing"], from: "#007a40", to: "#0a6fc2" },
+  cors: { big: ["Adaptive", "Optimization"], from: "#0a3cff", to: "#16c6ff", stat: "37% faster delivery" },
+  thesis: { big: ["MASc", "Thesis"], from: "#ff7b00", to: "#ffcc00", stat: "18% longer shelf life" },
+  sql: { big: ["Text", "to SQL"], from: "#6a2cff", to: "#ff2e93" },
+  sfc: { big: ["IoT", "Logistics"], from: "#d6202a", to: "#ff8a3d" },
+  eye: { big: ["Eye", "Tracking"], from: "#0f9fb0", to: "#7be0c8" },
+  patent: { big: ["Patent", "Filed"], from: "#e0a800", to: "#ff5f00" },
+};
+
+export const contact = {
+  heading: ["Let's Work", "Together."],
+  line: ["Research collaborations, talks or a role on your team.", "My inbox is open."],
+};
+
+export const footer = {
+  motto: ["Curious by nature.", "Rigorous by training.", "Practical by choice."],
+  made: "Made in Waterloo, Canada",
+};
