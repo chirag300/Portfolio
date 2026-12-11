@@ -4,7 +4,7 @@
 export const person = {
   name: "Chirag Seth",
   first: "Chirag",
-  tagline: ["I optimize supply chains", "and teach them to adapt."],
+  tagline: ["I build AI that predicts", "and models that decide."],
   now: ["PhD researcher, AI and", "Operations Research, Waterloo"],
   role: "PhD researcher in AI and Operations Research, University of Waterloo",
   email: "chirag30seth@gmail.com",
@@ -70,7 +70,7 @@ export const papers = [
     id: "sfc",
     short: "IoT-based logistics of fresh produce",
     title: "IoT-based logistics of fresh produce",
-    venue: "Smart Freight Centre Symposium, McGill University",
+    venue: "Sixth Smart Freight Symposium, McMaster University",
     year: "2024",
     note: "Representing the University of Waterloo",
     plate: "sensors",
@@ -115,11 +115,10 @@ export const roles = [
   {
     company: "Dawn Energy",
     color: "#ff6a3d",
-    role: "Details to follow",
+    role: "Mitacs research project",
     years: "2026",
-    lines: ["Chirag to confirm title, dates and scope."],
-    tags: [],
-    confirm: true,
+    lines: ["Demand response and fault detection for homes in British Columbia, with the University of Waterloo."],
+    tags: ["Demand response", "Fault detection", "Mitacs"],
   },
   {
     company: "Samsung",
@@ -167,8 +166,10 @@ export const courses = [
 ];
 
 export const people = [
-  { name: "Mehrdad Pirnia", relation: "MASc supervisor", detail: "Co-author on the adaptive optimization work. TA for his MSE 271 and MSE 446.", group: "Supervision" },
+  { name: "Mehrdad Pirnia", relation: "MASc and PhD supervisor", detail: "Co-author on the adaptive optimization work. TA for his MSE 271 and MSE 446.", group: "Supervision" },
   { name: "James H. Bookbinder", relation: "MASc co-supervisor", detail: "Co-author on the adaptive optimization preprint.", group: "Supervision" },
+  { name: "Costa Kapsis", relation: "Co-supervisor, energy projects", detail: "Supervised the Alert Labs and Dawn Energy Mitacs projects.", group: "Supervision" },
+  { name: "Olga Vechtomova", relation: "Text-to-SQL guidance", detail: "Guided the lightweight transformers text-to-SQL work.", group: "Supervision" },
   { name: "Utkarsh Singh", relation: "Co-author", detail: "Lightweight transformers for text-to-SQL, arXiv 2025.", group: "Collaboration" },
   { name: "Mehrnaaz Fani", relation: "Course professor", detail: "TA for MSE 436, Decision Support Systems.", group: "Teaching" },
   { name: "Lukasz Golab", relation: "Course professor", detail: "TA for MSE 446, Introduction to Machine Learning.", group: "Teaching" },
@@ -176,7 +177,7 @@ export const people = [
 ];
 
 export const intro =
-  "I'm a PhD researcher in AI and Operations Research at the University of Waterloo. I build optimization and reinforcement learning models that keep fresh food fresher on its way to you, a path that runs from data internships in India and Samsung to conference stages in Montréal, Edmonton and Seoul.";
+  "I'm a PhD researcher in AI and Operations Research at the University of Waterloo. I work where optimization meets machine learning, reinforcement learning and modern AI, on problems from electric aviation and home energy to HVAC fault detection and logistics, after data and ML internships at Samsung, Urban Company and BYJU’S.";
 
 // Four tilted cards. `art` picks the shape cut into the ring artwork.
 export const skills = [
@@ -185,24 +186,24 @@ export const skills = [
     art: "circle",
     from: "#0a3cff",
     to: "#0a9fe6",
-    back: "Multi-stage adaptive models that re-plan delivery routes as sensor data arrives.",
-    tags: ["Gurobi", "Stochastic programming", "Routing"],
+    back: "Stochastic and adaptive models that plan under uncertainty, for logistics, energy and aviation.",
+    tags: ["Gurobi", "Stochastic programming", "Scheduling"],
   },
   {
     title: ["Reinforcement", "Learning"],
     art: "square",
     from: "#00a152",
     to: "#0a9cb8",
-    back: "Deep Q-learning agents that learn when to reroute fresh produce before it spoils.",
-    tags: ["Deep Q-learning", "TensorFlow", "Simulation"],
+    back: "Agents that learn good decisions from feedback, from vehicle routing to energy control.",
+    tags: ["Deep Q-learning", "Simulation", "TensorFlow"],
   },
   {
-    title: ["Machine Learning", "& AI"],
+    title: ["Machine Learning", "& Modern AI"],
     art: "triangle",
     from: "#ff2e93",
     to: "#ff6a3d",
-    back: "Fault detection on IoT telemetry, transformers for text-to-SQL, vision on event cameras.",
-    tags: ["PyTorch", "LSTM autoencoders", "Transformers"],
+    back: "LLMs and transformers, anomaly detection on IoT telemetry, and vision on event cameras.",
+    tags: ["LLMs", "PyTorch", "Anomaly detection"],
   },
   {
     title: ["Data Engineering", "& Analytics"],
@@ -221,11 +222,12 @@ export const journey = [
   { id: "urban", year: "2022", place: "India", title: "Data intern, Urban Company", tone: ["#a6a6a6", "#4a443e"] },
   { id: "samsung", year: "2023", place: "India", title: "Software and ML intern, Samsung", tone: ["#6f8cff", "#1428a0"] },
   { id: "waterloo", year: "2023", place: "Waterloo", title: "MASc, Management Sciences", tone: ["#ffe27a", "#e0a800"] },
-  { id: "mcgill", year: "2024", place: "Montréal", title: "Smart Freight Centre, McGill", tone: ["#ff8f8f", "#d6202a"] },
+  { id: "mcmaster", year: "2024", place: "Hamilton", title: "Smart Freight Symposium, McMaster", tone: ["#ff8f8f", "#d6202a"] },
   { id: "edmonton", year: "2025", place: "Edmonton", title: "66th CORS Conference", tone: ["#7fd6ff", "#0a7bd6"] },
   { id: "seoul", year: "2025", place: "Seoul", title: "TSL Conference", tone: ["#9be7c4", "#16a06b"] },
   { id: "alert", year: "2025", place: "Waterloo", title: "Research scientist, Alert Labs", tone: ["#8fe0b4", "#1f8a5b"] },
-  { id: "phd", year: "2026", place: "Waterloo", title: "PhD begins", tone: ["#ffd0a1", "#a4988b"] },
+  { id: "dawn", year: "2026", place: "Waterloo", title: "Home energy research, Dawn Energy", tone: ["#ffb199", "#ff6a3d"] },
+  { id: "phd", year: "2026", place: "Waterloo", title: "PhD, electric aviation", tone: ["#ffd0a1", "#a4988b"] },
 ];
 
 // Polaroid pile. `icon` names a simple-icons export; tools without one show a wordmark.
@@ -236,7 +238,7 @@ export const tools = [
 ];
 
 export const talks = [
-  { id: "mcgill", year: "2024", place: "McGill University, Montréal", title: "Smart Freight Centre Symposium", tone: ["#ff8f8f", "#d6202a"] },
+  { id: "mcmaster", year: "2024", place: "McMaster University, Hamilton", title: "Sixth Smart Freight Symposium", tone: ["#ff8f8f", "#d6202a"] },
   { id: "edmonton", year: "2025", place: "Edmonton", title: "66th CORS Conference", tone: ["#7fd6ff", "#0a7bd6"] },
   { id: "seoul", year: "2025", place: "Seoul", title: "INFORMS TSL Conference", tone: ["#9be7c4", "#16a06b"] },
   { id: "defence", year: "2025", place: "University of Waterloo", title: "MASc thesis defence", tone: ["#ffe27a", "#e0a800"] },
