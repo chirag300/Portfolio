@@ -218,18 +218,18 @@ export const skills = [
 // Life stages for the floating photo frames. `photo` is filled in once Chirag's uploads arrive.
 export const journey = [
   { id: "delhi", year: "2019", place: "New Delhi", title: "B.Tech, Information Technology", tone: ["#ffb36b", "#ff7b00"] },
-  { id: "byjus", year: "2022", place: "India", title: "Analyst intern, BYJU’S", tone: ["#c58bd6", "#813588"] },
-  { id: "urban", year: "2022", place: "India", title: "Data intern, Urban Company", tone: ["#a6a6a6", "#4a443e"] },
+  { id: "byjus", obj: "books", year: "2022", place: "India", title: "Analyst intern, BYJU’S", tone: ["#c58bd6", "#813588"] },
+  { id: "urban", obj: "hammer-and-wrench", year: "2022", place: "India", title: "Data intern, Urban Company", tone: ["#a6a6a6", "#4a443e"] },
   { id: "sih", year: "2022", place: "India", title: "Won Smart India Hackathon", tone: ["#ffb36b", "#ff5f00"] },
-  { id: "samsung", year: "2023", place: "India", title: "Software and ML intern, Samsung", tone: ["#6f8cff", "#1428a0"] },
+  { id: "samsung", obj: "mobile-phone", year: "2023", place: "India", title: "Software and ML intern, Samsung", tone: ["#6f8cff", "#1428a0"] },
   { id: "waterloo", year: "2023", place: "Waterloo", title: "MASc, Management Sciences", tone: ["#ffe27a", "#e0a800"] },
   { id: "kitchener", year: "2023", place: "Kitchener", title: "Met Justin Trudeau at Oktoberfest", tone: ["#ff8f8f", "#d6202a"] },
   { id: "mcmaster", year: "2024", place: "Hamilton", title: "Smart Freight Symposium, McMaster", tone: ["#ff8f8f", "#d6202a"] },
   { id: "seoul", year: "2025", place: "Seoul", title: "TSL Conference", tone: ["#9be7c4", "#16a06b"] },
   { id: "edmonton", year: "2025", place: "Edmonton", title: "66th CORS Conference", tone: ["#7fd6ff", "#0a7bd6"] },
-  { id: "alert", year: "2025", place: "Waterloo", title: "Research scientist, Alert Labs", tone: ["#8fe0b4", "#1f8a5b"] },
+  { id: "alert", obj: "thermometer", year: "2025", place: "Waterloo", title: "Research scientist, Alert Labs", tone: ["#8fe0b4", "#1f8a5b"] },
   { id: "phd", year: "2026", place: "Waterloo", title: "PhD, electric aviation", tone: ["#ffd0a1", "#a4988b"] },
-  { id: "dawn", year: "2026", place: "Waterloo", title: "Home energy research, Dawn Energy", tone: ["#ffb199", "#ff6a3d"] },
+  { id: "dawn", obj: "light-bulb", year: "2026", place: "Waterloo", title: "Home energy research, Dawn Energy", tone: ["#ffb199", "#ff6a3d"] },
 ];
 
 // Photo strip from his Instagram. `place` only where the post or the photo shows it.
@@ -257,7 +257,7 @@ export const talks = [
   { id: "mcmaster", year: "2024", place: "McMaster University, Hamilton", title: "Sixth Smart Freight Symposium", tone: ["#ff8f8f", "#d6202a"] },
   { id: "edmonton", year: "2025", place: "Edmonton", title: "66th CORS Conference", tone: ["#7fd6ff", "#0a7bd6"] },
   { id: "seoul", year: "2025", place: "Seoul", title: "INFORMS TSL Conference", tone: ["#9be7c4", "#16a06b"] },
-  { id: "defence", year: "2025", place: "University of Waterloo", title: "MASc thesis defence", tone: ["#ffe27a", "#e0a800"] },
+  { id: "defence", obj: "scroll", year: "2025", place: "University of Waterloo", title: "MASc thesis defence", tone: ["#ffe27a", "#e0a800"] },
 ];
 
 // Poster artwork for the research cards.

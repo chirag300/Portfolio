@@ -1,12 +1,15 @@
 import { person } from "../data/content.js";
+import { photos } from "../data/photos.js";
 import Portrait from "./Portrait.jsx";
-import { Maple, Strawberry, Snowflake, Mortarboard } from "./Stickers.jsx";
 
-const stickers = [
-  { C: Maple, cls: "stk--maple", speed: -0.5, spin: 28 },
-  { C: Strawberry, cls: "stk--berry", speed: -0.25, spin: -22 },
-  { C: Snowflake, cls: "stk--snow", speed: -0.65, spin: 60 },
-  { C: Mortarboard, cls: "stk--cap", speed: -0.35, spin: -18 },
+// 3D objects clustered around the portrait: aviation, AI, Canada, academia, energy.
+// speed: vertical drift as the hero scrolls away (in viewport heights); drift: sideways push (in viewport widths).
+const objects = [
+  { name: "airplane", cls: "obj--plane", speed: -0.55, spin: -24, drift: -0.08 },
+  { name: "brain", cls: "obj--brain", speed: -0.25, spin: 18, drift: -0.05 },
+  { name: "maple-leaf", cls: "obj--maple", speed: -0.6, spin: 40, drift: 0.07 },
+  { name: "graduation-cap", cls: "obj--cap", speed: -0.3, spin: -16, drift: 0.05 },
+  { name: "high-voltage", cls: "obj--bolt", speed: -0.8, spin: 30, drift: 0.1 },
 ];
 
 export default function Hero() {
@@ -22,9 +25,9 @@ export default function Hero() {
         <Portrait />
       </figure>
 
-      {stickers.map(({ C, cls, speed, spin }) => (
-        <span key={cls} className={`stk ${cls}`} data-intro="sticker" data-speed={speed} data-spin={spin}>
-          <C />
+      {objects.map(({ name, cls, speed, spin, drift }, i) => (
+        <span key={name} className={`obj ${cls}`} data-speed={speed} data-spin={spin} data-drift={drift} aria-hidden="true">
+          <img src={photos[name]} alt="" width="256" height="256" style={{ "--d": `${i * -1.1}s` }} />
         </span>
       ))}
 

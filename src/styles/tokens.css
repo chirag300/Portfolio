@@ -20,16 +20,6 @@
   --color-shadow: rgb(0 0 0 / 0.18);
   --color-glow: rgb(255 123 0 / 0.45);
 
-  /* Sticker inks */
-  --stk-red: #e0312b;
-  --stk-berry: #ea3640;
-  --stk-berry-shade: #c21f2c;
-  --stk-seed: #ffd86b;
-  --stk-leaf: #2fa84f;
-  --stk-ice: #2f7bff;
-  --stk-cap: #1f2a44;
-  --stk-cap-side: #33416a;
-  --stk-gold: #f2b705;
 
   --font-sans: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
 

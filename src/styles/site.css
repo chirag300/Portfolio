@@ -257,40 +257,53 @@ html.js.ready [data-reveal].in {
   mask-image: linear-gradient(to bottom, var(--color-black) 72%, transparent 98%);
 }
 .portrait__img {
-  height: min(74svh, 62vw);
+  height: min(76svh, 64vw);
   width: auto;
 }
-.stk {
+/* 3D objects huddle around the portrait; the brain and cap sit in front of it, the rest behind. */
+.obj {
   position: absolute;
-  width: clamp(4.5rem, 10vw, 10rem);
-  filter: drop-shadow(0 10px 18px var(--color-shadow));
-}
-.stk-outline {
-  fill: var(--color-white);
-  stroke: var(--color-white);
-  stroke-linejoin: round;
-}
-.stk--maple {
-  left: 26%;
-  top: 44%;
+  width: clamp(5.5rem, 11vw, 11rem);
   z-index: 2;
 }
-.stk--berry {
-  left: 19%;
-  top: 66%;
-  z-index: 4;
-  width: clamp(5rem, 11vw, 11rem);
+.obj img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 18px 22px var(--color-shadow));
+  animation: bob 6s var(--d, 0s) ease-in-out infinite;
 }
-.stk--snow {
-  right: 25%;
-  top: 47%;
-  z-index: 2;
+@keyframes bob {
+  50% {
+    translate: 0 -0.9rem;
+    rotate: 5deg;
+  }
 }
-.stk--cap {
-  right: 20%;
-  top: 72%;
+.obj--plane {
+  left: calc(50% - 30vw);
+  top: 26%;
+  width: clamp(6rem, 13vw, 13rem);
+}
+.obj--brain {
+  left: calc(50% - 26vw);
+  top: 60%;
   z-index: 4;
-  width: clamp(5rem, 11.5vw, 11.5rem);
+}
+.obj--maple {
+  left: calc(50% + 15vw);
+  top: 30%;
+  width: clamp(6rem, 12vw, 12rem);
+}
+.obj--cap {
+  left: calc(50% + 13vw);
+  top: 64%;
+  z-index: 4;
+  width: clamp(6rem, 12.5vw, 12.5rem);
+}
+.obj--bolt {
+  left: calc(50% + 25vw);
+  top: 15%;
+  width: clamp(3.5rem, 6vw, 6rem);
 }
 .hero__hello {
   position: absolute;
@@ -516,15 +529,47 @@ html.js.ready [data-reveal].in {
   box-shadow: 0 24px 50px -20px var(--color-shadow);
 }
 .frame__img--ph {
+  position: relative;
   display: grid;
   place-items: center;
+  overflow: hidden;
   background: linear-gradient(150deg, var(--a), var(--b));
 }
+/* A soft glow that breathes behind the object, so empty cards still move. */
+.frame__img--ph::before {
+  content: "";
+  position: absolute;
+  width: 70%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(rgb(255 255 255 / 0.42), transparent 68%);
+  animation: breathe 5s ease-in-out infinite;
+}
+@keyframes breathe {
+  50% {
+    scale: 1.25;
+    opacity: 0.6;
+  }
+}
+.frame__obj {
+  position: relative;
+  width: 58%;
+  height: auto;
+  filter: drop-shadow(0 22px 24px rgb(0 0 0 / 0.28));
+  animation: bob 5.5s ease-in-out infinite;
+  transition: scale var(--dur-fast) var(--ease-out);
+}
+li:hover .frame__obj {
+  scale: 1.12;
+}
 .frame__year {
-  font-size: clamp(3rem, 6vw, 5.5rem);
+  position: absolute;
+  bottom: 5%;
+  font-size: clamp(2rem, 3.6vw, 3.4rem);
   font-weight: 600;
   letter-spacing: -0.06em;
-  color: var(--color-glass);
+  color: var(--color-white);
+  opacity: 0.55;
 }
 .frame__cap {
   display: flex;
@@ -546,7 +591,8 @@ html.js.ready [data-reveal].in {
 .float {
   position: absolute;
   z-index: 2;
-  filter: drop-shadow(0 10px 18px var(--color-shadow));
+  height: auto;
+  filter: drop-shadow(0 18px 22px var(--color-shadow));
 }
 .float--a {
   left: 5%;
@@ -1118,21 +1164,28 @@ html.motion .toolkit {
   .hero__portrait {
     bottom: 9.5rem;
   }
-  .stk--maple {
+  .obj--plane {
+    left: 2%;
+    top: 30%;
+  }
+  .obj--brain {
     left: 4%;
-    top: 40%;
+    top: 50%;
   }
-  .stk--berry {
-    left: 6%;
-    top: 56%;
+  .obj--maple {
+    left: auto;
+    right: 3%;
+    top: 30%;
   }
-  .stk--snow {
-    right: 4%;
-    top: 38%;
+  .obj--cap {
+    left: auto;
+    right: 2%;
+    top: 50%;
   }
-  .stk--cap {
-    right: 4%;
-    top: 55%;
+  .obj--bolt {
+    left: auto;
+    right: 30%;
+    top: 12%;
   }
   .hero__hello {
     top: auto;

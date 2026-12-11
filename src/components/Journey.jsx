@@ -1,6 +1,6 @@
 import { journey } from "../data/content.js";
 import Frame from "./Frame.jsx";
-import { Maple, Snowflake } from "./Stickers.jsx";
+import { photos } from "../data/photos.js";
 
 const SPEEDS = [0.35, -0.2, 0.15, -0.35, 0.25, -0.1, 0.4, -0.25, 0.2, -0.3];
 
@@ -18,7 +18,7 @@ export default function Journey() {
       <ol className="journey__frames">
         {journey.map((j, i) => (
           <li key={j.id} className={`frame frame--${i % 4}`} data-speed={SPEEDS[i % SPEEDS.length]} data-blur>
-            <Frame id={j.id} year={j.year} alt={j.title} tone={j.tone} />
+            <Frame id={j.id} obj={j.obj} year={j.year} alt={j.title} tone={j.tone} />
             <p className="frame__cap">
               <span className="frame__title">{j.title}</span>
               <span className="frame__meta">
@@ -28,8 +28,8 @@ export default function Journey() {
           </li>
         ))}
       </ol>
-      <span className="float float--a" data-speed="-0.6" aria-hidden="true"><Maple /></span>
-      <span className="float float--b" data-speed="0.5" aria-hidden="true"><Snowflake /></span>
+      <img className="float float--a" data-speed="-0.6" src={photos.robot} alt="" width="256" height="256" />
+      <img className="float float--b" data-speed="0.5" src={photos["chart-increasing"]} alt="" width="256" height="256" />
     </section>
   );
 }

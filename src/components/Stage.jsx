@@ -11,7 +11,7 @@ export default function Stage() {
       <ul className="stage__cards">
         {talks.map((t, i) => (
           <li key={t.id} className="talk" data-reveal style={{ "--i": i }}>
-            <Frame id={`talk-${t.id}`} year={t.year} alt={t.title} tone={t.tone} sizes="(max-width: 700px) 80vw, 22vw" />
+            <Frame id={`talk-${t.id}`} obj={t.obj} year={t.year} alt={t.title} tone={t.tone} sizes="(max-width: 700px) 80vw, 22vw" />
             <p className="talk__cap">
               <span className="talk__title">{t.title}</span>
               <span className="talk__meta">

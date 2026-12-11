@@ -66,17 +66,18 @@ function heroIntro() {
     .from(".nav__pill", { y: -60, opacity: 0, duration: 1 }, 0.1)
     .from(".hero__ch", { yPercent: 70, opacity: 0, duration: 1.3, stagger: 0.06 }, 0)
     .from(".portrait__img", { y: 90, scale: 0.92, opacity: 0, duration: 1.4 }, 0.25)
-    .from(".stk > svg", { scale: 0, rotate: -50, duration: 1.1, ease: "back.out(1.9)", stagger: 0.09 }, 0.75)
+    .from(".obj > img", { scale: 0, rotate: -50, duration: 1.1, ease: "back.out(1.9)", stagger: 0.09 }, 0.75)
     .from("[data-intro=hello]", { y: 40, opacity: 0, duration: 1, stagger: 0.12 }, 0.7);
 }
 
 function scrollScenes() {
   const vh = () => window.innerHeight;
 
-  // Hero: the name lifts away faster than the portrait, stickers drift and turn.
+  // Hero: the name lifts away faster than the portrait; the 3D objects scatter outward and turn.
   gsap.utils.toArray(".hero [data-speed]").forEach((el) => {
     gsap.to(el, {
       y: () => parseFloat(el.dataset.speed) * vh(),
+      x: () => parseFloat(el.dataset.drift || 0) * window.innerWidth,
       rotate: parseFloat(el.dataset.spin || 0),
       ease: "none",
       scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true, invalidateOnRefresh: true },
