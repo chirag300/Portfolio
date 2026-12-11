@@ -1,8 +1,8 @@
-// Placeholder figure until Chirag's portrait is cut out; swaps itself for hero.webp when that file exists.
+// Cut-out portrait (hero.webp); the silhouette only shows if that file is missing.
 import { photos } from "../data/photos.js";
 
 export default function Portrait() {
-  if (photos.hero) return <img className="portrait__img" src={photos.hero} alt="Chirag Seth" width="1200" height="1500" fetchpriority="high" />;
+  if (photos.hero) return <img className="portrait__img" src={photos.hero} alt="Chirag Seth" width="712" height="1350" fetchPriority="high" />;
   return (
     <svg className="portrait__img portrait__img--placeholder" viewBox="0 0 600 760" role="img" aria-label="Portrait of Chirag Seth, coming soon">
       <defs>

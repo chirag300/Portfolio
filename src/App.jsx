@@ -7,6 +7,7 @@ import Journey from "./components/Journey.jsx";
 import Toolkit from "./components/Toolkit.jsx";
 import Work from "./components/Work.jsx";
 import Stage from "./components/Stage.jsx";
+import Life from "./components/Life.jsx";
 import People from "./components/People.jsx";
 import Contact from "./components/Contact.jsx";
 import Footer from "./components/Footer.jsx";
@@ -29,6 +30,7 @@ export default function App() {
         <Toolkit />
         <Work />
         <Stage />
+        <Life />
         <People />
         <Contact />
       </main>

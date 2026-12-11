@@ -220,14 +220,30 @@ export const journey = [
   { id: "delhi", year: "2019", place: "New Delhi", title: "B.Tech, Information Technology", tone: ["#ffb36b", "#ff7b00"] },
   { id: "byjus", year: "2022", place: "India", title: "Analyst intern, BYJU’S", tone: ["#c58bd6", "#813588"] },
   { id: "urban", year: "2022", place: "India", title: "Data intern, Urban Company", tone: ["#a6a6a6", "#4a443e"] },
+  { id: "sih", year: "2022", place: "India", title: "Won Smart India Hackathon", tone: ["#ffb36b", "#ff5f00"] },
   { id: "samsung", year: "2023", place: "India", title: "Software and ML intern, Samsung", tone: ["#6f8cff", "#1428a0"] },
   { id: "waterloo", year: "2023", place: "Waterloo", title: "MASc, Management Sciences", tone: ["#ffe27a", "#e0a800"] },
+  { id: "kitchener", year: "2023", place: "Kitchener", title: "Met Justin Trudeau at Oktoberfest", tone: ["#ff8f8f", "#d6202a"] },
   { id: "mcmaster", year: "2024", place: "Hamilton", title: "Smart Freight Symposium, McMaster", tone: ["#ff8f8f", "#d6202a"] },
-  { id: "edmonton", year: "2025", place: "Edmonton", title: "66th CORS Conference", tone: ["#7fd6ff", "#0a7bd6"] },
   { id: "seoul", year: "2025", place: "Seoul", title: "TSL Conference", tone: ["#9be7c4", "#16a06b"] },
+  { id: "edmonton", year: "2025", place: "Edmonton", title: "66th CORS Conference", tone: ["#7fd6ff", "#0a7bd6"] },
   { id: "alert", year: "2025", place: "Waterloo", title: "Research scientist, Alert Labs", tone: ["#8fe0b4", "#1f8a5b"] },
-  { id: "dawn", year: "2026", place: "Waterloo", title: "Home energy research, Dawn Energy", tone: ["#ffb199", "#ff6a3d"] },
   { id: "phd", year: "2026", place: "Waterloo", title: "PhD, electric aviation", tone: ["#ffd0a1", "#a4988b"] },
+  { id: "dawn", year: "2026", place: "Waterloo", title: "Home energy research, Dawn Energy", tone: ["#ffb199", "#ff6a3d"] },
+];
+
+// Photo strip from his Instagram. `place` only where the post or the photo shows it.
+export const life = [
+  { id: "life-ottawa", alt: "Chirag by the river in Ottawa", place: "Ottawa" },
+  { id: "life-cliff", alt: "Chirag at sunset by the water" },
+  { id: "life-toronto", alt: "Chirag at Nathan Phillips Square, Toronto", place: "Toronto" },
+  { id: "life-coffee", alt: "Chirag with a coffee" },
+  { id: "life-winter", alt: "Chirag on a frozen lakeshore in winter" },
+  { id: "life-bheemtal", alt: "Chirag boating at Bheemtal", place: "Bheemtal" },
+  { id: "life-lights", alt: "Chirag under a canopy of winter lights" },
+  { id: "life-harbour", alt: "Chirag on the Toronto waterfront", place: "Toronto" },
+  { id: "life-garden", alt: "Chirag in a summer garden" },
+  { id: "life-dusk", alt: "Chirag on a rooftop at dusk" },
 ];
 
 // Polaroid pile. `icon` names a simple-icons export; tools without one show a wordmark.

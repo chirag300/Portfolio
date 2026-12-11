@@ -17,7 +17,7 @@ export default function Journey() {
       </div>
       <ol className="journey__frames">
         {journey.map((j, i) => (
-          <li key={j.id} className={`frame frame--${i % 4}`} data-speed={SPEEDS[i]} data-blur>
+          <li key={j.id} className={`frame frame--${i % 4}`} data-speed={SPEEDS[i % SPEEDS.length]} data-blur>
             <Frame id={j.id} year={j.year} alt={j.title} tone={j.tone} />
             <p className="frame__cap">
               <span className="frame__title">{j.title}</span>
