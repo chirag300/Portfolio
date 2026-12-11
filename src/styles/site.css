@@ -250,15 +250,19 @@ html.js.ready [data-reveal].in {
 }
 .hero__portrait {
   position: absolute;
-  inset: auto 0 0;
-  margin-inline: auto;
-  width: fit-content;
+  bottom: 0;
+  /* His head sits right of the photo's centre (his arm reaches left), so pull the figure left to centre the face. */
+  left: 50%;
+  width: max-content;
+  translate: -60% 0;
   z-index: 3;
-  mask-image: linear-gradient(to bottom, var(--color-black) 72%, transparent 98%);
+  mask-image: linear-gradient(to bottom, var(--color-black) 74%, transparent 98%);
 }
 .portrait__img {
-  height: min(76svh, 64vw);
+  display: block;
+  height: min(84svh, 92vw);
   width: auto;
+  max-width: none;
 }
 /* 3D objects huddle around the portrait; the brain and cap sit in front of it, the rest behind. */
 .obj {
@@ -280,29 +284,29 @@ html.js.ready [data-reveal].in {
   }
 }
 .obj--plane {
-  left: calc(50% - 30vw);
-  top: 26%;
+  left: 25%;
+  top: 22%;
   width: clamp(6rem, 13vw, 13rem);
 }
 .obj--brain {
-  left: calc(50% - 26vw);
+  left: 21%;
   top: 60%;
   z-index: 4;
 }
 .obj--maple {
-  left: calc(50% + 15vw);
-  top: 30%;
+  left: 65%;
+  top: 22%;
   width: clamp(6rem, 12vw, 12rem);
 }
 .obj--cap {
-  left: calc(50% + 13vw);
-  top: 64%;
+  left: 69%;
+  top: 62%;
   z-index: 4;
   width: clamp(6rem, 12.5vw, 12.5rem);
 }
 .obj--bolt {
-  left: calc(50% + 25vw);
-  top: 15%;
+  left: 77%;
+  top: 11%;
   width: clamp(3.5rem, 6vw, 6rem);
 }
 .hero__hello {
@@ -1159,7 +1163,7 @@ html.motion .toolkit {
     inset-block-start: 14svh;
   }
   .portrait__img {
-    height: min(60svh, 118vw);
+    height: min(54svh, 108vw);
   }
   .hero__portrait {
     bottom: 9.5rem;

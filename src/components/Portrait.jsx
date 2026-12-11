@@ -2,7 +2,7 @@
 import { photos } from "../data/photos.js";
 
 export default function Portrait() {
-  if (photos.hero) return <img className="portrait__img" src={photos.hero} alt="Chirag Seth" width="685" height="841" fetchPriority="high" />;
+  if (photos.hero) return <img className="portrait__img" src={photos.hero} alt="Chirag Seth" width="1944" height="1900" fetchPriority="high" />;
   return (
     <svg className="portrait__img portrait__img--placeholder" viewBox="0 0 600 760" role="img" aria-label="Portrait of Chirag Seth, coming soon">
       <defs>
